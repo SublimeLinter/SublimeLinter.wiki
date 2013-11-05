@@ -1,0 +1,1 @@
+Welcome to the SublimeLinter3 wiki!
