@@ -1,6 +1,6 @@
 [Package Control]: https://sublime.wbond.net/installation
 
-SublimeLinter can be installed via Package Control or from source. We strongly recommend that you use Package Control, since that will provide automatic updates with update messages.
+SublimeLinter can be installed via [Package Control][] or from source. We strongly recommend that you use Package Control, since that will provide automatic updates with update messages.
 
 Regardless of how you install SublimeLinter, once it is installed you will want to install linters appropriate to the languages in which you will be writing. Again, we strongly recommend that you use Package Control to install linters. To install linters from source, see the install instructions in the linter’s repository.
 
