@@ -1,0 +1,1 @@
+SublimeLinter is designed to work well out of the box, but just about every aspect of its operation can be customized it to your taste at multiple scopes.
