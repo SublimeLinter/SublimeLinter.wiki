@@ -1,3 +1,3 @@
-SublimeLinter is a **framework** for linter plugins. Most linter plugins do little more than define the interface to a linter executable (e.g. [pep8]() or [jshint](http://jshint.org)). SublimeLinter has extensive facilities available that allow this interface to be defined exclusively through configuration of class attributes, with no coding necessary.
+SublimeLinter is a **framework** for linter plugins. Most linter plugins do little more than define the interface to a linter executable (e.g. [pep8](http://pep8.readthedocs.org/en/latest/) or [jshint](http://jshint.org/docs/)). SublimeLinter has extensive facilities available that allow this interface to be defined exclusively through configuration of class attributes, with no coding necessary.
 
 Some linters, however, will need to do more work to set up the environment for the linter executable, or may do the linting directly in the linter plugin itself.
