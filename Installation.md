@@ -35,4 +35,4 @@ When SublimeLinter is loaded, it performs a number of actions to initialize its 
 
 **Next:** [Usage](Usage)
 
-[Back home](home)
+[Home](Home)
