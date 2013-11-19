@@ -10,7 +10,7 @@ To install via [Package Control][], follow these steps:
 1. Open the Command Palette (`cmd+shift+p` on Mac OS X, `ctrl+shift+p` on Linux/Windows).
 1. Type `install` and select `Package Control: Install Package` from the Command Palette. There will be a pause of a few seconds while Package Control finds the available packages.
 1. When the list of available packages appears, type `linter` and select `SublimeLinter`.
-1. After a few seconds SublimeLinter will be installed and loaded. Depending on your setup, you may see some prompts from SublimeLinter. For more information on SublimeLinter’s startup actions, see [Startup actions](#startup-actions) below.
+1. After a few seconds SublimeLinter will be installed and loaded. Depending on your setup, you may see some prompts from SublimeLinter. For more information on SublimeLinter’s startup actions, see [Startup actions](Installation#startup-actions) below.
 
 ### Installing from source
 To install from source, quit Sublime Text and do the following from a terminal:
