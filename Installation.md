@@ -19,3 +19,5 @@ To install from source, quit Sublime Text and do the following from a terminal:
 cd '/path/to/Sublime Text 3/Packages'
 git clone https://github.com/SublimeLinter/SublimeLinter3.git SublimeLinter
 ```
+
+[Back home](home)
