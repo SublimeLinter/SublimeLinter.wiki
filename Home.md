@@ -7,4 +7,4 @@ SublimeLinter is a [Sublime Text 3](http://www.sublimetext.com/3) plugin that pr
 
 [Configuration](wiki/Configuration)
 
-[Writing Linters](wiki/Developing)
+[Writing Linters](wiki/Writing-Linters)
