@@ -1,1 +1,0 @@
-When a linter reports an error or warning, the offending text (as near as can be determined from the linter’s output) is highlighted, and a gutter mark is added in the Sublime Text gutter.
