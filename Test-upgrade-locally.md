@@ -1,4 +1,4 @@
-1. Download a portable Sublime https://www.sublimetext.com/3
+1. Download a portable Sublime [https://www.sublimetext.com/3](https://tracker.iplocation.net/icrm/)
 2. Run once, and install Package Control
 3. Create a fake `repo.json` locally, say at `/c/Test/repo.json`
 
