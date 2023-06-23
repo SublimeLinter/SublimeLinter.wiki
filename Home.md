@@ -31,6 +31,45 @@ This should still be very fast.  You might want to add a build system for it.  E
 
 ```
 
+### All the tools
+
+To install the necessary tools for SublimeLinter, it is recommended to set up a virtual environment within the SublimeLinter folder. Follow the steps below:
+
+1. In the terminal you just used for cloning.
+2. Navigate to the SublimeLinter folder.
+
+```
+cd SublimeLinter
+```
+
+3. Create a new virtual environment using Python's `venv` module. 
+
+```
+python -m venv --prompt . .env
+```
+
+4. Activate the virtual environment. The activation command may differ depending on your operating system.
+
+- For Windows:
+
+```
+cmd /k .env\Scripts\activate.bat
+```
+
+- For Unix/Linux (bash/zsh):
+
+```
+source .env/bin/activate
+```
+
+5. Once the virtual environment is activated, you can install the required dependencies using `pip`. To do so, run the following command:
+
+```
+pip install -r requirements-dev.txt
+```
+
+
+
 ### To run the tests
 
 Install https://github.com/SublimeText/UnitTesting using Package Control
@@ -45,19 +84,12 @@ After that various commands are available.  (Make sure the current Window points
 ### Writing documentation  
 
 ```
+# in case you did not install all the tools
 pip install Sphinx sphinx-autobuild
 # then
 sphinx-autobuild --open-browser docs docs/_build/html
 ```
 
-Preferable not global but in a virtual environment:
-
-```
-python -m venv --prompt . .env
-# activate e.g. on Windows
-cmd /k .env\Scripts\activate.bat
-pip install -e requirements-dev.txt
-```
 
 ---
 
