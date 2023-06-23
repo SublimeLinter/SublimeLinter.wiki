@@ -45,7 +45,7 @@ After that various commands are available.  (Make sure the current Window points
 ### Writing documentation  
 
 ```
-pip install Sphinx sphinx-rtd-theme sphinx-autobuild
+pip install Sphinx sphinx-autobuild
 # then
 sphinx-autobuild --open-browser docs docs/_build/html
 ```
