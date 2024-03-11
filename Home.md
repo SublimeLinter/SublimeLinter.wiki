@@ -33,7 +33,8 @@ This should still be very fast.  You might want to add a build system for it.  E
 
 ### All the tools
 
-To install the necessary tools for SublimeLinter, it is recommended to set up a virtual environment within the SublimeLinter folder. Follow the steps below:
+To install the necessary tools for SublimeLinter, it is recommended to set up a virtual environment within the SublimeLinter folder. 
+These days, I recommend [rye](https://rye-up.com/) as your project manager. Follow the steps below:
 
 1. In the terminal you just used for cloning.
 2. Navigate to the SublimeLinter folder.
@@ -42,30 +43,10 @@ To install the necessary tools for SublimeLinter, it is recommended to set up a 
 cd SublimeLinter
 ```
 
-3. Create a new virtual environment using Python's `venv` module. 
+3. Setup the environment 
 
 ```
-python -m venv --prompt . .env
-```
-
-4. Activate the virtual environment. The activation command may differ depending on your operating system.
-
-- For Windows:
-
-```
-cmd /k .env\Scripts\activate.bat
-```
-
-- For Unix/Linux (bash/zsh):
-
-```
-source .env/bin/activate
-```
-
-5. Once the virtual environment is activated, you can install the required dependencies using `pip`. To do so, run the following command:
-
-```
-pip install -r requirements-dev.txt
+rye sync
 ```
 
 
